@@ -1,0 +1,117 @@
+{
+  "schema": "cases",
+  "columns_desc": "",
+  "meta_sample": {
+    "problem": "PC-8599",
+    "task": 0,
+    "requested": 4096,
+    "failed": 0
+  },
+  "shard_count": 4,
+  "total_records": 16384,
+  "has_failed_field": true,
+  "failed_total": 0,
+  "seed_total": 0,
+  "unique_seeds": 0,
+  "shards": [
+    {
+      "file": "results_0.json.gz",
+      "schema": "cases",
+      "records": 4096
+    },
+    {
+      "file": "results_1.json.gz",
+      "schema": "cases",
+      "records": 4096
+    },
+    {
+      "file": "results_2.json.gz",
+      "schema": "cases",
+      "records": 4096
+    },
+    {
+      "file": "results_3.json.gz",
+      "schema": "cases",
+      "records": 4096
+    }
+  ],
+  "numeric_stats": {
+    "case": {
+      "count": 16384,
+      "min": 0.0,
+      "max": 7.0,
+      "mean": 3.5,
+      "std": 2.29128784747792
+    },
+    "coherence": {
+      "count": 16384,
+      "min": 0.135818733,
+      "max": 20.0521134,
+      "mean": 4.023851686897468,
+      "std": 4.997269008024039
+    },
+    "duty": {
+      "count": 16384,
+      "min": 0.0,
+      "max": 0.975398305,
+      "mean": 0.4592576273235328,
+      "std": 0.3471708140727773
+    },
+    "ell": {
+      "count": 16384,
+      "min": 0.0,
+      "max": 1.35,
+      "mean": 0.6749999999999792,
+      "std": 0.5031152949375551
+    },
+    "jetPower": {
+      "count": 16384,
+      "min": 0.000373379083,
+      "max": 15.8236351,
+      "mean": 3.083606645873026,
+      "std": 3.8274835487995924
+    },
+    "maxOff": {
+      "count": 16384,
+      "min": 0.73,
+      "max": 1180.0,
+      "mean": 237.89430053710979,
+      "std": 435.9223488013755
+    },
+    "meanFlux": {
+      "count": 16384,
+      "min": 0.0172096883,
+      "max": 4.33335666,
+      "mean": 1.3846556521045397,
+      "std": 1.1007183159766036
+    },
+    "rep": {
+      "count": 16384,
+      "min": 0.0,
+      "max": 2047.0,
+      "mean": 1023.5,
+      "std": 591.2066051728448
+    },
+    "restartCount": {
+      "count": 16384,
+      "min": 0.0,
+      "max": 422.0,
+      "mean": 114.30743408203125,
+      "std": 95.01510289800669
+    },
+    "supply": {
+      "count": 16384,
+      "min": 1.0,
+      "max": 3.0,
+      "mean": 2.0,
+      "std": 1.0
+    },
+    "tilt": {
+      "count": 16384,
+      "min": 0.00078288556,
+      "max": 1.56945916,
+      "mean": 0.7761110770162849,
+      "std": 0.45667151945711526
+    }
+  }
+}

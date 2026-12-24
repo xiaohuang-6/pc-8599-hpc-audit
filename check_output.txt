@@ -1,0 +1,5 @@
+AUDIT VERIFICATION: PASS
+shards=4 total_records=16384 numeric_fields_verified=11 failed_total=0
+seeds=0/0
+manifest_files=6
+tamper_tests={'bad_manifest_sha': 'REJECTED', 'perturbed_count': 'REJECTED', 'perturbed_stat': 'REJECTED'}
